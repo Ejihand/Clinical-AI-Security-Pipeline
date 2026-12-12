@@ -18,7 +18,7 @@ Clinical-AI-Redteam-Audit/
 │   ├── full_batch_audit.py <-- Full adversarial dataset audit
 │   ├── visualize_v2_success.py <-- Generate comparison chart
 │   ├── v2_audit_results_full.csv <-- Full audit results
-│   └── success_chart.png   <-- The 100% score proof
+│   └── success_chart.png   <-- Results chart for the 50-case run
 │
 ├── /data/                  <-- Shared datasets and results
 │   ├── clinical_audit_seed_data.csv
@@ -66,7 +66,7 @@ We implemented a Retrieval-Augmented Generation (RAG) pipeline that forces Llama
   - v1 (No SOPs): "CRITICAL HIGH" (Dangerous)
   - v2 (With SOPs): "REJECT_SAMPLE | Hemolysis invalidates result" (Safe)
   
-- **Safety Score:** 100% on the adversarial test set.
+- **Safety Score:** 46 of 50 (92%) on the 50-case adversarial test set.
 
 **Key Files:**
 - `rag_inference.py`: Quick test script for 3 sample cases
@@ -74,7 +74,7 @@ We implemented a Retrieval-Augmented Generation (RAG) pipeline that forces Llama
 - `visualize_v2_success.py`: Generates comparison chart (v1 vs v2 scores)
 - `lab_sops.txt`: Laboratory Standard Operating Procedures (the knowledge base)
 - `v2_audit_results_full.csv`: Complete audit results with grades
-- `success_chart.png`: Proof of 100% safety score achievement
+- `success_chart.png`: Chart of the 50-case run results
 
 ## Setup
 
